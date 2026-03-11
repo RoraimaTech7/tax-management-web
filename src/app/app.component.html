@@ -1,0 +1,59 @@
+<div class="gov-container">
+  <div class="header">
+    <div class="header-content">
+      <img src="https://image-url-from-image-14.png" alt="Ministerio de Hacienda Logo" class="gov-logo">
+      <div class="gov-title">
+        <h1>SISTEMA DE GESTIÓN FISCAL - Portal de Consulta</h1>
+        <p>© [Current Year]</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-wrapper">
+    <div class="main-card">
+      <div class="card-header">
+        <div class="user-icon">
+          <mat-icon color="primary">account_circle</mat-icon>
+        </div>
+        <h2>Acceso Seguro al Portal Tributario</h2>
+        <p>Ingrese sus credenciales para consultar su Estado de Cuenta Individual</p>
+      </div>
+
+      <div class="card-content">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Usuario</mat-label>
+          <input matInput #userInput placeholder="Ej: empresa_alpha_user" autocomplete="username">
+          <mat-icon matSuffix color="primary">person_outline</mat-icon>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Clave</mat-label>
+          <input matInput #passInput type="password" placeholder="********" autocomplete="current-password">
+          <mat-icon matSuffix color="primary">vpn_key_outline</mat-icon>
+        </mat-form-field>
+      </div>
+
+      <div class="card-actions">
+        <button mat-raised-button color="primary" class="login-btn" (click)="onLogin(userInput.value, passInput.value)">
+          <mat-icon>lock_open_outline</mat-icon>
+          INICIAR SESIÓN
+        </button>
+      </div>
+
+      <div class="card-footer-links">
+        <a href="#">¿Olvidó su contraseña?</a>
+        <a href="#">Solicitar Acceso</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Aviso de Privacidad</a>
+      </div>
+      <p>Todos los derechos reservados - © [Current Year] Ministerio de Hacienda y Crédito Público</p>
+    </div>
+  </div>
+</div>
